@@ -17,7 +17,7 @@ export const COMPANY_INFO = {
     },
     {
       name: "Facebook",
-      href: "https://www.facebook.com/BuildWithVision",
+      href: "https://www.facebook.com/profile.php?id=61598466561553",
       handle: "Build With Vision",
     },
     {
