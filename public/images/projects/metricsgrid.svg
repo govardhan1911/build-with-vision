@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050b1a"/>
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="line4" x1="120" y1="340" x2="680" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g4)"/>
+  <rect x="56" y="42" width="688" height="416" rx="18" fill="#0b132b" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Header -->
+  <rect x="88" y="68" width="160" height="18" rx="6" fill="#f8fafc"/>
+  <rect x="570" y="66" width="142" height="24" rx="8" fill="#7c3aed"/>
+  <!-- Metric Pills -->
+  <rect x="88" y="108" width="194" height="72" rx="12" fill="#111c3a" stroke="#3b82f6" stroke-opacity="0.3"/>
+  <rect x="108" y="126" width="70" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="108" y="146" width="110" height="16" rx="5" fill="#38bdf8"/>
+
+  <rect x="303" y="108" width="194" height="72" rx="12" fill="#111c3a" stroke="#8b5cf6" stroke-opacity="0.3"/>
+  <rect x="323" y="126" width="70" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="323" y="146" width="110" height="16" rx="5" fill="#c084fc"/>
+
+  <rect x="518" y="108" width="194" height="72" rx="12" fill="#111c3a" stroke="#06b6d4" stroke-opacity="0.3"/>
+  <rect x="538" y="126" width="70" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="538" y="146" width="110" height="16" rx="5" fill="#2dd4bf"/>
+  <!-- Analytics Chart Card -->
+  <rect x="88" y="202" width="624" height="226" rx="14" fill="#0f172a" stroke="#334155"/>
+  <path d="M124 374 C 190 354, 240 280, 310 296 C 380 312, 430 230, 510 248 C 580 264, 620 198, 676 184" stroke="url(#line4)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="310" cy="296" r="6" fill="#38bdf8"/>
+  <circle cx="510" cy="248" r="6" fill="#a855f7"/>
+  <circle cx="676" cy="184" r="6" fill="#c084fc"/>
+  <line x1="124" y1="398" x2="676" y2="398" stroke="#1e293b" stroke-width="2"/>
+  <line x1="124" y1="330" x2="676" y2="330" stroke="#1e293b" stroke-width="1" stroke-dasharray="6 6"/>
+  <line x1="124" y1="262" x2="676" y2="262" stroke="#1e293b" stroke-width="1" stroke-dasharray="6 6"/>
+</svg>
